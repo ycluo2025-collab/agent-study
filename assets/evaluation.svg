@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="660" viewBox="0 0 1120 660" role="img" aria-label="Agent 的质量应该怎样评估">
+<defs><marker id="arrow" markerWidth="9" markerHeight="9" refX="8" refY="4" orient="auto"><path d="M0 0L8 4L0 8" fill="#52647c"/></marker></defs>
+<style>text{font-family:"Hiragino Sans GB","Noto Sans CJK SC","Microsoft YaHei",sans-serif;fill:#172b44}.title{font-size:30px;font-weight:700}.sub{font-size:17px;fill:#53677d}.label{font-size:20px;font-weight:700}.body{font-size:17px}.note{font-size:18px;fill:#3b526b}</style>
+<rect width="1120" height="660" rx="20" fill="#f6f8fc"/>
+<text x="42" y="55" class="title">Agent 的质量应该怎样评估</text>
+<text x="42" y="88" class="sub">先定义成功与禁止动作，再检查质量、过程、延迟与成本。</text>
+<polyline points="335,210 415,210" fill="none" stroke="#52647c" stroke-width="2.4" marker-end="url(#arrow)"/>
+<polyline points="710,210 790,210" fill="none" stroke="#52647c" stroke-width="2.4" marker-end="url(#arrow)"/>
+<polyline points="560,280 560,365" fill="none" stroke="#52647c" stroke-width="2.4" marker-end="url(#arrow)"/>
+<polyline points="935,280 935,365" fill="none" stroke="#52647c" stroke-width="2.4" marker-end="url(#arrow)"/>
+<polyline points="710,425 790,425" fill="none" stroke="#52647c" stroke-width="2.4" marker-end="url(#arrow)"/>
+<rect x="45" y="145" width="290" height="135" rx="12" fill="#ffffff" stroke="#b6c7dc" stroke-width="1.6"/>
+<text x="63" y="178" class="label">输入与标注</text>
+<text x="63" y="208" class="body">真实任务及边界用例</text>
+<text x="63" y="234" class="body">参考证据与目标业务状态</text>
+<text x="63" y="260" class="body">开发集与冻结测试集分离</text>
+<rect x="415" y="145" width="295" height="135" rx="12" fill="#e7f0ff" stroke="#709bd1" stroke-width="1.6"/>
+<text x="433" y="178" class="label">任务结果</text>
+<text x="433" y="208" class="body">答案是否正确完整</text>
+<text x="433" y="234" class="body">业务产物是否真实有效</text>
+<text x="433" y="260" class="body">引用是否支持结论</text>
+<rect x="790" y="145" width="285" height="135" rx="12" fill="#e5f3eb" stroke="#75aa90" stroke-width="1.6"/>
+<text x="808" y="178" class="label">过程约束</text>
+<text x="808" y="208" class="body">工具、参数与权限正确</text>
+<text x="808" y="234" class="body">安全终止与结果可追溯</text>
+<text x="808" y="260" class="body">没有未经授权的副作用</text>
+<rect x="415" y="365" width="295" height="125" rx="12" fill="#ffffff" stroke="#b6c7dc" stroke-width="1.6"/>
+<text x="433" y="398" class="label">运行效率</text>
+<text x="433" y="428" class="body">P50 / P95 / P99 延迟</text>
+<text x="433" y="454" class="body">每次尝试与每成功任务成本</text>
+<text x="433" y="480" class="body">重试与人工接管情况</text>
+<rect x="790" y="365" width="285" height="125" rx="12" fill="#fff0dd" stroke="#c69a61" stroke-width="1.6"/>
+<text x="808" y="398" class="label">对照与回归</text>
+<text x="808" y="428" class="body">固定版本配对比较</text>
+<text x="808" y="454" class="body">按任务难度和风险分桶</text>
+<text x="808" y="480" class="body">失败样本进入回归集</text>
+<text x="42" y="596" class="note">忠实于检索上下文，不等于事实正确；模型裁判也需要人工校准。</text>
+<text x="42" y="624" class="note">报告指标时说明样本、分母、基线和时间窗口。</text>
+</svg>

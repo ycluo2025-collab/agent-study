@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="660" viewBox="0 0 1120 660" role="img" aria-label="上下文与记忆如何分层">
+<defs><marker id="arrow" markerWidth="9" markerHeight="9" refX="8" refY="4" orient="auto"><path d="M0 0L8 4L0 8" fill="#52647c"/></marker></defs>
+<style>text{font-family:"Hiragino Sans GB","Noto Sans CJK SC","Microsoft YaHei",sans-serif;fill:#172b44}.title{font-size:30px;font-weight:700}.sub{font-size:17px;fill:#53677d}.label{font-size:20px;font-weight:700}.body{font-size:17px}.note{font-size:18px;fill:#3b526b}</style>
+<rect width="1120" height="660" rx="20" fill="#f6f8fc"/>
+<text x="42" y="55" class="title">上下文与记忆如何分层</text>
+<text x="42" y="88" class="sub">每轮只装入相关信息；长期保存与每轮全部注入是两件不同的事。</text>
+<polyline points="365,215 470,265" fill="none" stroke="#52647c" stroke-width="2.4" marker-end="url(#arrow)"/>
+<text x="390" y="230" class="sub">选择</text>
+<polyline points="365,410 420,410 420,345 470,345" fill="none" stroke="#52647c" stroke-width="2.4" marker-end="url(#arrow)"/>
+<text x="380" y="390" class="sub">检索</text>
+<polyline points="780,305 865,305" fill="none" stroke="#52647c" stroke-width="2.4" marker-end="url(#arrow)"/>
+<polyline points="975,395 975,505 625,505 625,395" fill="none" stroke="#52647c" stroke-width="2.4" marker-end="url(#arrow)"/>
+<text x="730" y="535" class="sub">循环维护</text>
+<rect x="45" y="145" width="320" height="140" rx="12" fill="#ffffff" stroke="#b6c7dc" stroke-width="1.6"/>
+<text x="63" y="178" class="label">稳定指令与工具定义</text>
+<text x="63" y="208" class="body">任务规则、输出约束</text>
+<text x="63" y="234" class="body">当前可用且授权的工具</text>
+<text x="63" y="260" class="body">精简说明，按需发现</text>
+<rect x="45" y="340" width="320" height="140" rx="12" fill="#e5f3eb" stroke="#75aa90" stroke-width="1.6"/>
+<text x="63" y="373" class="label">外部存储与检索</text>
+<text x="63" y="403" class="body">长期偏好、业务知识库</text>
+<text x="63" y="429" class="body">原始文档和大型工具结果</text>
+<text x="63" y="455" class="body">保留来源、版本与访问控制</text>
+<rect x="470" y="215" width="310" height="180" rx="12" fill="#e7f0ff" stroke="#709bd1" stroke-width="1.6"/>
+<text x="488" y="248" class="label">本轮模型上下文</text>
+<text x="488" y="278" class="body">当前目标与硬约束</text>
+<text x="488" y="304" class="body">近期原始消息与任务状态</text>
+<text x="488" y="330" class="body">相关证据与工具结果</text>
+<text x="488" y="356" class="body">为输出与推理预留预算</text>
+<rect x="865" y="215" width="220" height="180" rx="12" fill="#fff0dd" stroke="#c69a61" stroke-width="1.6"/>
+<text x="883" y="248" class="label">下一轮更新</text>
+<text x="883" y="278" class="body">读取新反馈</text>
+<text x="883" y="304" class="body">保留关键条件</text>
+<text x="883" y="330" class="body">压缩无关历史</text>
+<text x="883" y="356" class="body">必要时回查原文</text>
+<text x="42" y="596" class="note">压缩必须保留目标、决定、约束、已验证事实和未完成事项。</text>
+<text x="42" y="624" class="note">摘要应区分事实与假设；窗口装得下，不代表模型一定能可靠利用。</text>
+</svg>

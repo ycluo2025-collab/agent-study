@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="660" viewBox="0 0 1120 660" role="img" aria-label="工具调用如何通过执行前检查">
+<defs><marker id="arrow" markerWidth="9" markerHeight="9" refX="8" refY="4" orient="auto"><path d="M0 0L8 4L0 8" fill="#52647c"/></marker></defs>
+<style>text{font-family:"Hiragino Sans GB","Noto Sans CJK SC","Microsoft YaHei",sans-serif;fill:#172b44}.title{font-size:30px;font-weight:700}.sub{font-size:17px;fill:#53677d}.label{font-size:20px;font-weight:700}.body{font-size:17px}.note{font-size:18px;fill:#3b526b}</style>
+<rect width="1120" height="660" rx="20" fill="#f6f8fc"/>
+<text x="42" y="55" class="title">工具调用如何通过执行前检查</text>
+<text x="42" y="88" class="sub">以退款申请为例：查询与预览可以先完成，高风险提交在批准与复核后进行。</text>
+<polyline points="345,205 410,205" fill="none" stroke="#52647c" stroke-width="2.4" marker-end="url(#arrow)"/>
+<polyline points="720,205 790,205" fill="none" stroke="#52647c" stroke-width="2.4" marker-end="url(#arrow)"/>
+<polyline points="932,270 932,355" fill="none" stroke="#52647c" stroke-width="2.4" marker-end="url(#arrow)"/>
+<text x="950" y="320" class="sub">确认后</text>
+<polyline points="790,415 720,415" fill="none" stroke="#52647c" stroke-width="2.4" marker-end="url(#arrow)"/>
+<polyline points="410,415 345,415" fill="none" stroke="#52647c" stroke-width="2.4" marker-end="url(#arrow)"/>
+<rect x="45" y="145" width="300" height="125" rx="12" fill="#e7f0ff" stroke="#709bd1" stroke-width="1.6"/>
+<text x="63" y="178" class="label">模型提出调用</text>
+<text x="63" y="208" class="body">工具名、参数、call_id</text>
+<text x="63" y="234" class="body">这里只是请求，还没有执行</text>
+<rect x="410" y="145" width="310" height="125" rx="12" fill="#ffffff" stroke="#b6c7dc" stroke-width="1.6"/>
+<text x="428" y="178" class="label">服务端校验</text>
+<text x="428" y="208" class="body">schema 与业务条件检查</text>
+<text x="428" y="234" class="body">用户、租户和资源归属鉴权</text>
+<rect x="790" y="145" width="285" height="125" rx="12" fill="#fff0dd" stroke="#c69a61" stroke-width="1.6"/>
+<text x="808" y="178" class="label">生成具体预览</text>
+<text x="808" y="208" class="body">订单、金额、原因与影响</text>
+<text x="808" y="234" class="body">等待授权人批准此版本</text>
+<rect x="790" y="355" width="285" height="125" rx="12" fill="#ffffff" stroke="#b6c7dc" stroke-width="1.6"/>
+<text x="808" y="388" class="label">执行前再次检查</text>
+<text x="808" y="418" class="body">审批对象与参数未变化</text>
+<text x="808" y="444" class="body">权限与订单状态仍然有效</text>
+<rect x="410" y="355" width="310" height="125" rx="12" fill="#e5f3eb" stroke="#75aa90" stroke-width="1.6"/>
+<text x="428" y="388" class="label">幂等执行与对账</text>
+<text x="428" y="418" class="body">稳定操作键与执行账本</text>
+<text x="428" y="444" class="body">超时先查结果，避免重复</text>
+<rect x="45" y="355" width="300" height="125" rx="12" fill="#ffffff" stroke="#b6c7dc" stroke-width="1.6"/>
+<text x="63" y="388" class="label">返回真实结果</text>
+<text x="63" y="418" class="body">工具反馈与 call_id 关联</text>
+<text x="63" y="444" class="body">区分成功、失败与未知</text>
+<text x="42" y="596" class="note">任何校验未通过，都应停止该动作；模型选择工具不能授予权限。</text>
+<text x="42" y="624" class="note">写操作超时不代表未执行；幂等保证需要下游服务配合。</text>
+</svg>

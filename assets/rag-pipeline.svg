@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="660" viewBox="0 0 1120 660" role="img" aria-label="RAG 从文档到有依据的答案">
+<defs><marker id="arrow" markerWidth="9" markerHeight="9" refX="8" refY="4" orient="auto"><path d="M0 0L8 4L0 8" fill="#52647c"/></marker></defs>
+<style>text{font-family:"Hiragino Sans GB","Noto Sans CJK SC","Microsoft YaHei",sans-serif;fill:#172b44}.title{font-size:30px;font-weight:700}.sub{font-size:17px;fill:#53677d}.label{font-size:20px;font-weight:700}.body{font-size:17px}.note{font-size:18px;fill:#3b526b}</style>
+<rect width="1120" height="660" rx="20" fill="#f6f8fc"/>
+<text x="42" y="55" class="title">RAG 从文档到有依据的答案</text>
+<text x="42" y="88" class="sub">离线侧保证资料可用与可追溯，在线侧只向模型提供当前用户有权访问的证据。</text>
+<polyline points="290,205 365,205" fill="none" stroke="#52647c" stroke-width="2.4" marker-end="url(#arrow)"/>
+<polyline points="650,205 735,205" fill="none" stroke="#52647c" stroke-width="2.4" marker-end="url(#arrow)"/>
+<polyline points="507,270 507,355" fill="none" stroke="#52647c" stroke-width="2.4" marker-end="url(#arrow)"/>
+<text x="520" y="320" class="sub">索引供检索</text>
+<polyline points="290,415 365,415" fill="none" stroke="#52647c" stroke-width="2.4" marker-end="url(#arrow)"/>
+<polyline points="650,415 735,415" fill="none" stroke="#52647c" stroke-width="2.4" marker-end="url(#arrow)"/>
+<rect x="45" y="145" width="245" height="125" rx="12" fill="#ffffff" stroke="#b6c7dc" stroke-width="1.6"/>
+<text x="63" y="178" class="label">采集与解析</text>
+<text x="63" y="208" class="body">正文、表格、OCR 与版面</text>
+<text x="63" y="234" class="body">保留来源、页码与版本</text>
+<rect x="365" y="145" width="285" height="125" rx="12" fill="#e7f0ff" stroke="#709bd1" stroke-width="1.6"/>
+<text x="383" y="178" class="label">分块与索引</text>
+<text x="383" y="208" class="body">结构化分块与元数据</text>
+<text x="383" y="234" class="body">词法、向量或其他索引</text>
+<rect x="735" y="145" width="335" height="125" rx="12" fill="#fff0dd" stroke="#c69a61" stroke-width="1.6"/>
+<text x="753" y="178" class="label">更新与权限治理</text>
+<text x="753" y="208" class="body">同步文档 ACL 与版本</text>
+<text x="753" y="234" class="body">删除、撤权传播至缓存</text>
+<rect x="45" y="355" width="245" height="125" rx="12" fill="#ffffff" stroke="#b6c7dc" stroke-width="1.6"/>
+<text x="63" y="388" class="label">用户问题与身份</text>
+<text x="63" y="418" class="body">多轮消歧与必要澄清</text>
+<text x="63" y="444" class="body">可信身份决定可见范围</text>
+<rect x="365" y="355" width="285" height="125" rx="12" fill="#e7f0ff" stroke="#709bd1" stroke-width="1.6"/>
+<text x="383" y="388" class="label">召回与重排</text>
+<text x="383" y="418" class="body">权限过滤后召回候选</text>
+<text x="383" y="444" class="body">融合、重排并组装证据</text>
+<rect x="735" y="355" width="335" height="125" rx="12" fill="#e5f3eb" stroke="#75aa90" stroke-width="1.6"/>
+<text x="753" y="388" class="label">生成与核验</text>
+<text x="753" y="418" class="body">结论关联真实证据位置</text>
+<text x="753" y="444" class="body">不充分时澄清或部分回答</text>
+<text x="42" y="596" class="note">诊断顺序：数据 → 解析 → 权限 → 召回 → 排序 → 上下文 → 生成。</text>
+<text x="42" y="624" class="note">RAG 不要求必须使用向量数据库；策略要用业务评测验证。</text>
+</svg>
